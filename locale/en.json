@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "TokenPlus quota balance",
+    "description": "Shows the remaining quota of the current TokenPlus API key as a floating widget, with the key name, peak/off-peak pricing status, adjustable background opacity and viewport-aware panel placement.",
+    "detail": "docs/DETAIL.md"
+  }
+}

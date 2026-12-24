@@ -1,0 +1,69 @@
+{
+  "name": "dsh-tokenplus-balance",
+  "version": "0.2.0",
+  "description": "TokenPlus API Key 限额余量看板（DSH 插件）：按当前 API Key 的限额与已用量显示剩余额度，悬浮挂件显示 Key 名称、计价时段（忙/闲），可调背景不透明度、自动贴合屏幕边缘。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "lib",
+    "assets",
+    "locale",
+    "docs",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "tokenplus",
+    "balance",
+    "quota",
+    "widget"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "author": {
+    "name": "Moo-YY",
+    "url": "https://github.com/Moo-YY"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Moo-YY/dsh-tokenplus-balance.git"
+  },
+  "homepage": "https://github.com/Moo-YY/dsh-tokenplus-balance#readme",
+  "bugs": {
+    "url": "https://github.com/Moo-YY/dsh-tokenplus-balance/issues"
+  },
+  "dshhub": {
+    "schemaVersion": 1,
+    "displayName": "TokenPlus 限额余量",
+    "summary": "在 DSH 界面悬浮显示当前 TokenPlus API Key 的限额剩余额度；点开看限额/已用/使用率、当前 Key 名称与计价时段（忙/闲），可调挂件背景不透明度、拖动位置。只读查询，不改 TokenPlus 任何数据。",
+    "categories": [
+      "费用",
+      "Web UI"
+    ],
+    "surfaces": [
+      "host",
+      "web"
+    ],
+    "permissions": {
+      "network": [
+        "https://www.tokenplus.cn"
+      ]
+    }
+  }
+}

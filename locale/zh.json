@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "TokenPlus 限额余量",
+    "description": "按当前 TokenPlus API Key 的限额和已用量显示剩余额度，悬浮挂件显示 Key 名称与计价时段（忙/闲），可调背景不透明度并自动贴合屏幕边缘。",
+    "detail": "docs/DETAIL.md"
+  }
+}
