@@ -29,6 +29,8 @@ TokenPlus 没有用 API Key 读限额的公开接口，插件用**网页登录�
 
 ## 安装
 
+需要 DSH `>= 0.2.3`：插件通过宿主 `webServer` 路由准入（每条路由声明 `auth: 'required'`，由 DSH 校验登录态）暴露前端资源与设置接口；旧版 DSH 会忽略该字段，因此已在 `package.json` 的 `engines.dsh` 中限制最低版本。
+
 在 DSH 中用 Plugin Manager 安装（本地目录或 npm 包）：
 
 - 本地目录：把本目录放到固定位置，然后对 DSH 说「装上这个插件」或调用 `plugin_manager install_bundle`。

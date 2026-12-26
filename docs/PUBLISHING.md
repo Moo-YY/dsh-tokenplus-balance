@@ -10,7 +10,8 @@
 - [x] 中英文展示元数据 `locale/en.json` / `locale/zh.json`
 - [x] MIT `LICENSE`、`README.md`、`docs/DETAIL.md`、图标 `icon.svg`
 - [x] `package.json` 含 `dshhub` 展示块（`schemaVersion: 1`）与 `keywords`（含 `dsh-plugin`、`deepseek-harness`）
-- [x] 已移除 `private: true`，版本 `0.2.0`
+- [x] 已移除 `private: true`，版本 `0.2.1`
+- [x] `engines.dsh: ">=0.2.3"`，所有 `webServer` 路由声明 `auth: 'required'`（可清除目录中的 HTTP 路由风险披露）
 
 ## 渠道一：GitHub 仓库 + topic（自动发现）
 

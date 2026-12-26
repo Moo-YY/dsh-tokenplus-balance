@@ -1,6 +1,6 @@
 {
   "name": "dsh-tokenplus-balance",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "TokenPlus API Key 限额余量看板（DSH 插件）：按当前 API Key 的限额与已用量显示剩余额度，悬浮挂件显示 Key 名称、计价时段（忙/闲），可调背景不透明度、自动贴合屏幕边缘。",
   "type": "module",
   "main": "lib/index.js",
@@ -31,6 +31,9 @@
     "widget"
   ],
   "license": "MIT",
+  "engines": {
+    "dsh": ">=0.2.3"
+  },
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"

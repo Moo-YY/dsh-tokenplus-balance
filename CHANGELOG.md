@@ -1,5 +1,11 @@
 # 变更日志
 
+## 0.2.1（2026-12-27）
+
+- **接入 DSH 宿主 HTTP 路由准入**：`widget.js`、`overview.json`、`settings.json` 三个 `webServer.register` 路由显式声明 `auth: 'required'`，不再依赖旧版宿主忽略鉴权字段的行为；跨站写请求的 Origin/Host/`Sec-Fetch-Site` 与 `Content-Type` 校验保留为纵深防御。
+- **声明 DSH 版本要求**：`package.json` 增加 `engines.dsh: ">=0.2.3"`（该版本起 `WebRoute.auth` 生效，`<0.2.3` 的宿主会忽略路由鉴权字段，因此不再支持）。
+- 补齐目录要求的“未接入路由准入”提示清理依据。
+
 ## 0.2.0（2026-12-24）
 
 - **设置与详情面板自动贴合屏幕边缘**（参考 dsh-aliyun-balance 的 placePanel）：水平方向钳进视口，垂直方向比较挂件上下剩余空间自动向上/向下展开，动态 maxHeight（≤70vh、≤560px）超出在面板内滚动；设置表单展开、窗口 resize、数据刷新时重新计算。
